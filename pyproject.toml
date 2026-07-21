@@ -27,9 +27,8 @@ tokens = ["tiktoken>=0.5"]
 dev = ["pytest>=7.0", "PyYAML>=6.0", "tiktoken>=0.5"]
 
 [project.urls]
-# TODO: replace <your-github-username> with your real GitHub handle before publishing
-Homepage = "https://github.com/<your-github-username>/obsidian-bm25-rag"
-Issues = "https://github.com/<your-github-username>/obsidian-bm25-rag/issues"
+Homepage = "https://github.com/bentabol/obsidian-bm25-rag"
+Issues = "https://github.com/bentabol/obsidian-bm25-rag/issues"
 
 [project.scripts]
 obsidian-bm25-rag = "obsidian_bm25_rag.indexer:main"
